@@ -1,17 +1,30 @@
-# slot_machine_sharanov
+# Лабораторная работа №9. Flutter: StatefulWidget и управление состоянием
 
-A new Flutter project.
+Автор: Шаранов Максим Иванович, группа ИСП-242  
+Дата сдачи: 05.12.2026
+Описание: Игровой автомат на Flutter. При нажатии кнопки «КРУТИТЬ» три барабана крутятся с анимацией и замедлением, монеты прибавляются за победу и убывают за проигрыш. Есть джекпот на трёх семёрках.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Что изучили
 
-A few resources to get you started if this is your first Flutter project:
+1. Научились управлять состоянием: при нажатии кнопки картинки меняются, счётчик монет обновляется.
+2. Создали `SlotRow` как отдельный `StatelessWidget` с параметрами.
+3. Проверки `mounted` после `await`, защита от отрицательных монет, блокировка кнопок во время вращения.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Скриншот приложения
+
+![Скриншот приложения](img/step4_sharanov.png)
+
+---
+
+## Как запустить
+
+```bash
+git clone https://github.com/MaxSh67/Flutter_Lab9.git
+cd slot_machine_sharanov
+flutter pub get
+flutter run -d chrome
+```
